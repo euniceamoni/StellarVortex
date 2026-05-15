@@ -1,0 +1,3 @@
+[workspace]
+members = ["contracts/stellar_vortex"]
+resolver = "2"
